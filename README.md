@@ -1,6 +1,6 @@
-# This is an example repo for BSD capstone project.
+# BTS530 & BTS630 Capstone Project-2027
 
-# Group_00
+# Group_00 (Example Group)
 
 ## "Members"
 | Name                | Role                    | GitHub Handle      | Email                              |
