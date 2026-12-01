@@ -40,7 +40,7 @@ Professors and students will be able to communicate through announcements, messa
 - **Appwrite**: Open-source backend as a service (BaaS) for authentication, database, and storage management.
 
 ### **Integrations**
-...
+(potential API, AI integration, etc.)
 
 ### **Form Validation**
 - **React Hook Form**: Simplifies form management and validation.
