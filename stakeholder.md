@@ -1,3 +1,3 @@
 1. Stakeholder Analysis Matrix
 
-2. Stakeholder communication Analysis Table
+2. Stakeholder Communication Analysis Table
